@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goswami Web art's-modern grid cards</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --accent: #00f2fe;
+            --btn-grad: linear-gradient(45deg, #ff4500, #ff8c00);
+        }
+        body {
+            font-family: sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            padding: 20px 30px;
+        }
+        .title {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .title h2 {
+            font-size: 26px;
+            margin-bottom: 6px;
+            color: var(--accent);
+        }
+        .title p {
+            font-size: 15px;
+            color: #d0d7de;
+        }
+        input[name="lang-mode"] {
+            display: none;
+            opacity: 0;
+            position: absolute;
+        }
+        .mode-switch {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 30px;
+        }
+        .mode-switch label {
+            padding: 8px 22px;
+            border-radius: 25px;
+            border: 1px solid var(--accent);
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+        #hi-inr:checked ~ .mode-switch label[for="hi-inr"],
+        #en-usd:checked ~ .mode-switch label[for="en-usd"] {
+            background: var(--accent) !important;
+            color: #0f2027 !important;
+        }
+        .en {
+            display: none;
+        }
+        #en-usd:checked ~ .grid-container .hi {
+            display: none !important;
+        }
+        #en-usd:checked ~ .grid-container .en {
+            display: block !important;
+        }
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .glass-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+            padding: 25px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .glass-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--accent);
+        }
+        .price {
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--accent);
+            margin: 15px 0;
+        }
+        .features {
+            list-style: none;
+            margin-bottom: 20px;
+            line-height: 1.8;
+            font-size: 15px;
+            color: #e0e0e0;
+        }
+        .order-btn {
+            display: inline-block;
+            background: var(--btn-grad);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="title">
+        <h2>Goswami Web Art</h2>
+        <p>Digital website and Digital card packages</p>
+        </div>
+        <input type="radio" name="lang-mode" id="hi-inr" checked>
+        <input type="radio" name="lang-mode" id="en-usd">
+        <div class="mode-switch">
+            <label for="hi-inr">₹ INR</label>
+            <label for="en-usd">$ USD</label>
+        </div>
+    <div class="grid-container">
+        <div class="glass-card">
+            <div class="hi">
+            <h3>डिजिटल विजिटिंग कार्ड</h3>
+            <div class ="price">₹499</div>
+            <ul class="features">
+                <li>✓ डायरेक्ट WhatsApp बटन</li>
+                <li>✓ गुगल मैप लोकेशन</li>
+                <li>✓ मोबाइल फ्रैंडली डिज़ाइन</li>
+            </ul>
+            <a href="index.html" class="order-btn">अभी बुक करें</a>
+        </div>
+        <div class="en">
+            <h3>Digital visiting Card</h3>
+            <div class="price">$ 15</div>
+            <ul class="features">
+                <li>✓ Direct WhatsApp button</li>
+                <li>✓ Google Map Integration</li>
+                <li>✓ 100% Mobile responsive</li>
+            </ul>
+            <a href="index.html" class="order-btn">ORDER NOW</a>
+        </div>
+       </div>
+        <div class="glass-card">
+            <div class="hi">
+            <h3>बिजनेस वेबसाइट</h3>
+            <div class="price">₹1,499</div>
+            <ul class="features">
+                <li>✓ 4 से 5 कस्टम पेज</li>
+                <li>✓ फ़ोटो गैलरी और सर्विस</li>
+                <li>✓ फ़्री GitHub होस्टिंग</li>
+            </ul>
+            <a href="index.html" class="order-btn">अभी बुक करें</a>
+        </div>
+        <div class="en">
+            <h3>Business Website</h3>
+            <div class="price">$ 35</div>
+            <ul class="features">
+                <li>✓ 4-5 Custom pages</li>
+                <li>✓ Photo gallery and services</li>
+                <li>✓ Free GitHub hosting</li>
+            </ul>
+            <a href="index.html" class="order-btn">ORDER NOW</a>
+        </div>
+                </div>
+        <div class="glass-card">
+            <div class="hi">
+            <h3>ऑनलाइन शॉप पेज</h3>
+            <div class="price">₹999</div>
+            <ul class="features">
+                <li>✓ प्रोडक्ट लिस्ट और रेट</li>
+                <li>✓ सीधा WhatsApp पर ऑर्डर</li>
+                <li>✓ तेज और आकर्षक डिज़ाइन</li>
+            </ul>
+            <a href="index.html" class="order-btn">अभी बुक करें</a>
+        </div>
+    <div class="en">
+        <h3>Online Shop Page</h3>
+        <div class="price">$ 25</div>
+        <ul class="features">
+            <li>✓ Product Catalogue and Pricing</li>
+            <li>✓ Direct WhatsApp ordering</li>
+            <li>✓ Fast and modern UI Design</li>
+        </ul>
+        <a href="index.html" class="order-btn">ORDER NOW</a>
+    </div>
+    </div>
+    </div>
+    <div style="text-align:center; margin-top: 25px;">
+        <a href="index.html" style="background-color: #0056b3; color: white; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: bold;">
+            back to home 
+        </a>
+    </div>
+    
+</body>
+</html>

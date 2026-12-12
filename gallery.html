@@ -1,0 +1,60 @@
+<!doctype html>
+<html>
+    <head>
+        <style>
+            body {
+                background-color: #f4f4f9;
+                font-family: sans-serif;
+                padding: 20px;
+                text-align: center;
+            }
+            h2 {
+            color: #0056b3;
+            }
+            .grid-box {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+                max-width: 600px;
+                margin: 20px auto;
+            }
+            .item {
+                background-color: white;
+                padding: 20px;
+                border-radius: 12px;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.1)
+            }
+            .item h3 {
+                color: #0056b3;
+                margin-top: 0;}
+                @media (max-width: 500px) .grid-box {
+                    grid-templet-colums: 1fr;}
+                }
+        </style>
+    </head>
+    <body>
+        <h2>my projects </h2>
+        <div class="grid-box">
+            <div class="item">
+            <h3>project 1</h3>
+            <p>profile card </p>
+            </div>
+            <div class="item">
+                <h3>project 2</h3>
+                <p>login form</p>
+        </div>
+        <div class="item">
+            <h3>project 3</h3>
+            <p>sign up page</p>
+        </div>
+        <div class="item">
+            <h3>project 4</h3>
+            <p>portfolio site</p>
+        </div>
+        <div style ="text-align:center; margin-top:25px;">
+            <a href="index.html" style="background-color: #0056b3; color: white; padding: 10px 20px; border-radius: 8px text-decoration: none; font-weight: bold;">
+                   back to home 
+            </a>
+        </div>
+    </body>
+</html>
